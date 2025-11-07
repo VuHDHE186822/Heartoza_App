@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Heartoza_App</string>
+    <string name="product_image">Ảnh sản phẩm</string>
+    <string name="product_thumbnail">Ảnh thu nhỏ sản phẩm</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="sort_options">
+        <item>Mặc định</item>
+        <item>Giá tăng dần</item>
+        <item>Giá giảm dần</item>
+    </string-array>
+    <string name="minus">Giảm số lượng</string>
+    <string name="plus">Tăng số lượng</string>
+    <string name="remove">Xóa sản phẩm</string>
+
+</resources>

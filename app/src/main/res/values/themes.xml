@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Heartoza" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorSecondary">@color/brandSecondary</item>
+        <item name="colorError">@color/brandError</item>
+
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <!-- Widget defaults -->
+        <item name="materialButtonStyle">@style/Heartoza.Button</item>
+        <item name="textInputStyle">@style/Heartoza.TextInputLayout</item>
+        <item name="textAppearanceBodyMedium">@style/Heartoza.Body</item>
+    </style>
+
+    <style name="Heartoza.Button" parent="Widget.Material3.Button">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:layout_width">match_parent</item>
+    </style>
+
+    <style name="Heartoza.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_height">48dp</item>
+    </style>
+
+    <style name="Heartoza.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/inputBg</item>
+        <item name="boxStrokeColor">@color/inputStroke</item>
+        <item name="hintTextColor">@color/onSurfaceSecondary</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Heartoza.Body">
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

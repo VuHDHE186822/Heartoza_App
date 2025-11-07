@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/surface"
+    tools:context=".ui.home.HomeFragment">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/txtWelcome"
+            style="@style/Heartoza.Headline"
+            android:text="Xin chào"
+            android:textColor="@color/onSurface"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/txtSub"
+            android:text="Chúc bạn mua sắm vui vẻ cùng Heartoza!"
+            android:textSize="14sp"
+            android:textColor="@color/onSurfaceSecondary"
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Products -->
+        <TextView
+            android:text="Sản phẩm bán chạy"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="@dimen/section_spacing"
+            android:textColor="@color/brandPrimary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/productList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginTop="8dp" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/section_spacing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGoProducts"
+                style="@style/Heartoza.Button"
+                android:text="Xem tất cả sản phẩm"
+                android:backgroundTint="@color/brandPrimary"
+                android:textColor="@android:color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGoCart"
+                style="@style/Heartoza.Button"
+                android:text="Đi tới giỏ hàng"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/brandSecondary"
+                android:textColor="@android:color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                style="@style/Heartoza.OutlinedButton"
+                android:text="Đăng xuất"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

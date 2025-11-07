@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment"     android:title="Trang chủ" android:icon="@drawable/ic_home" />
+    <item android:id="@+id/productsFragment" android:title="Sản phẩm"  android:icon="@drawable/ic_grid" />
+    <item android:id="@+id/cartFragment"     android:title="Giỏ hàng"  android:icon="@drawable/ic_cart" />
+    <item android:id="@+id/ordersFragment"   android:title="Đơn hàng"  android:icon="@drawable/ic_orders" />
+    <item android:id="@+id/profileFragment"  android:title="Tôi"       android:icon="@drawable/ic_user" />
+</menu>

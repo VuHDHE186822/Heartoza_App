@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="140dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/bg_card"
+    android:gravity="center_horizontal"
+    android:foreground="?attr/selectableItemBackground">
+
+    <ImageView
+        android:id="@+id/ivRelThumb"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/product_image"
+        android:background="@color/surfaceVariant" />
+
+    <TextView
+        android:id="@+id/tvRelName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên sản phẩm"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/onSurface" />
+
+    <TextView
+        android:id="@+id/tvRelPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="200.000 đ"
+        android:textSize="13sp"
+        android:textColor="@color/brandPrimary"
+        android:layout_marginTop="2dp" />
+</LinearLayout>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cart_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:background="@color/surface"
+    android:padding="@dimen/screen_padding"
+    android:paddingBottom="96dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/Heartoza.Headline"
+            android:text="Giỏ hàng của bạn"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Danh sách sản phẩm -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:nestedScrollingEnabled="false" />
+
+        <!-- Nếu giỏ trống -->
+        <TextView
+            android:id="@+id/tvEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Giỏ hàng trống"
+            android:textColor="@color/onSurfaceSecondary"
+            android:gravity="center"
+            android:padding="16dp"
+            android:visibility="gone" />
+
+        <!-- Ghi chú đơn hàng -->
+        <LinearLayout
+            android:id="@+id/notesSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ghi chú cho đơn hàng"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/onSurface"/>
+
+            <EditText
+                android:id="@+id/edtAccessory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Phụ kiện kèm theo (ví dụ: gấu bông nhỏ, hoa khô…)"
+                android:textColor="@color/onSurface"
+                android:textColorHint="@color/onSurfaceSecondary"/>
+
+            <Spinner
+                android:id="@+id/spLed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_chip" />
+
+            <EditText
+                android:id="@+id/edtCardMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="2"
+                android:gravity="top"
+                android:layout_marginTop="8dp"
+                android:hint="Lời nhắn trong thiệp"
+                android:textColor="@color/onSurface"
+                android:textColorHint="@color/onSurfaceSecondary"/>
+
+            <EditText
+                android:id="@+id/edtWish"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="2"
+                android:gravity="top"
+                android:layout_marginTop="8dp"
+                android:hint="Mong muốn (ví dụ: giao sớm, gói thật đẹp…)"
+                android:textColor="@color/onSurface"
+                android:textColorHint="@color/onSurfaceSecondary"/>
+        </LinearLayout>
+
+        <!-- Tóm tắt + nút đặt hàng -->
+        <LinearLayout
+            android:id="@+id/summaryBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvSubtotalLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Tổng tạm tính"
+                    android:textColor="@color/onSurfaceSecondary" />
+
+                <TextView
+                    android:id="@+id/tvSubtotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 đ"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="@color/brandPrimary" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCheckout"
+                style="@style/Heartoza.Button"
+                android:layout_marginTop="10dp"
+                android:text="Đặt hàng ngay"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:backgroundTint="@color/brandPrimary"
+                android:textColor="@android:color/white"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,27 @@
+
+<resources>
+<!-- Brand -->
+<color name="brandPrimary">#6366F1</color>
+<color name="brandSecondary">#14B8A6</color>
+<color name="brandError">#EF4444</color>
+
+<!-- Surfaces & Text -->
+<color name="surface">#FFFFFF</color>
+<color name="surfaceVariant">#F6F7FB</color>
+<color name="onSurface">#111111</color>
+<color name="onSurfaceSecondary">#6B7280</color>
+<color name="outline">#E5E7EB</color>
+
+<!-- Inputs -->
+<color name="inputBg">#FFFFFFFF</color>
+<color name="inputStroke">#E5E7EB</color>
+
+<!-- BottomNav -->
+<color name="bottomNavBg">#FFFFFFFF</color>
+<color name="bottomNavActive">#111111</color>
+<color name="bottomNavInactive">#9CA3AF</color>
+
+<!-- (phòng khi icon/vector cũ cần) -->
+<color name="white">#FFFFFFFF</color>
+<color name="black">#FF000000</color>
+</resources>

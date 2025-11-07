@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.sapphire.heartoza_app.ui.home.HomeFragment"
+        android:label="Trang chủ"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.sapphire.heartoza_app.ui.products.ProductsFragment"
+        android:label="Sản phẩm"
+        tools:layout="@layout/fragment_products">
+        <action
+            android:id="@+id/action_products_to_productDetail"
+            app:destination="@id/productDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.sapphire.heartoza_app.ui.cart.CartFragment"
+        android:label="Giỏ hàng"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.sapphire.heartoza_app.ui.profile.ProfileFragment"
+        android:label="Tôi"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/ordersFragment"
+        android:name="com.sapphire.heartoza_app.ui.orders.OrdersFragment"
+        android:label="Orders"
+        tools:layout="@layout/fragment_orders">
+        <action
+            android:id="@+id/action_orders_to_detail"
+            app:destination="@id/orderDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orderDetailFragment"
+        android:name="com.sapphire.heartoza_app.ui.orders.OrderDetailFragment"
+        android:label="Order Detail"
+        tools:layout="@layout/fragment_order_detail">
+        <argument
+            android:name="orderId"
+            app:argType="integer" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.sapphire.heartoza_app.ui.products.ProductDetailFragment"
+        android:label="Chi tiết sản phẩm"
+        tools:layout="@layout/fragment_product_detail">
+        <argument
+            android:name="productId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_productDetail_self"
+            app:destination="@id/productDetailFragment" />
+    </fragment>
+</navigation>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alias để tránh lỗi nơi còn tham chiếu @style/Heartoza -->
+    <style name="Heartoza" parent="Theme.Heartoza"/>
+</resources>

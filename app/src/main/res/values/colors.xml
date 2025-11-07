@@ -1,0 +1,21 @@
+<resources>
+    <color name="brandPrimary">#818CF8</color>
+    <color name="brandSecondary">#2DD4BF</color>
+    <color name="brandError">#F87171</color>
+
+    <color name="surface">#0B0C10</color>
+    <color name="surfaceVariant">#151821</color>
+    <color name="onSurface">#FFFFFF</color>
+    <color name="onSurfaceSecondary">#C5C9D3</color>
+    <color name="outline">#272B35</color>
+
+    <color name="inputBg">#12141B</color>
+    <color name="inputStroke">#2A2F3A</color>
+
+    <color name="bottomNavBg">#0B0C10</color>
+    <color name="bottomNavActive">#FFFFFF</color>
+    <color name="bottomNavInactive">#8B93A7</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
